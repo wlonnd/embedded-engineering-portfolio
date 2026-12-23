@@ -4,6 +4,21 @@
 
 ## 项目
 
+按简历项目粒度拆分的仓库：
+
+- [embedded-signalchain-hal](https://github.com/wlonnd/embedded-signalchain-hal)
+- [circuit-model-explorer](https://github.com/wlonnd/circuit-model-explorer)
+- [wireless-channel-simulator](https://github.com/wlonnd/wireless-channel-simulator)
+- [stm32-lcr-meter](https://github.com/wlonnd/stm32-lcr-meter)
+- [mspm0-thd-analyzer](https://github.com/wlonnd/mspm0-thd-analyzer)
+- [scope-filter-lut](https://github.com/wlonnd/scope-filter-lut)
+- [linux-edge-power-usb](https://github.com/wlonnd/linux-edge-power-usb)
+- [gas-monitoring-prototype](https://github.com/wlonnd/gas-monitoring-prototype)
+- [stm32-smart-helmet](https://github.com/wlonnd/stm32-smart-helmet)（待建仓）
+- [stm32-dc-motor-pwm](https://github.com/wlonnd/stm32-dc-motor-pwm)（待建仓）
+- [stm32-stepper-control](https://github.com/wlonnd/stm32-stepper-control)（待建仓）
+- [bldc-adaptive-control](https://github.com/wlonnd/bldc-adaptive-control)（待建仓）
+
 ### 1. Cross-Platform Signal-Chain Drivers and DSP
 STM32F407 与 TI MSPM0G3507 信号链驱动与采样处理实践，覆盖 DDS、ADC/DAC、SPI 外设、定时器触发采样、DMA、FFT 与串口屏通信。重点是跨平台驱动封装、采样链路调试和软硬件协同。
 
