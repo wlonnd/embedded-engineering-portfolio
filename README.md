@@ -12,7 +12,7 @@
 - [stm32-lcr-meter](https://github.com/wlonnd/stm32-lcr-meter)
 - [mspm0-thd-analyzer](https://github.com/wlonnd/mspm0-thd-analyzer)
 - [scope-filter-lut](https://github.com/wlonnd/scope-filter-lut)
-- [linux-edge-power-usb](https://github.com/wlonnd/linux-edge-power-usb)
+- [linux-edge-power-usb](https://github.com/wlonnd/linux-edge-power-usb)（待确认归属，不作为简历项目）
 - [gas-monitoring-prototype](https://github.com/wlonnd/gas-monitoring-prototype)
 - [stm32-smart-helmet](https://github.com/wlonnd/stm32-smart-helmet)（待建仓）
 - [stm32-dc-motor-pwm](https://github.com/wlonnd/stm32-dc-motor-pwm)（待建仓）
